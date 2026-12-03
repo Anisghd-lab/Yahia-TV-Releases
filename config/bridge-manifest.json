@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02T11:56:09Z",
+  "revision": 5,
+  "vod": {
+    "primaryBaseUrl": "https://miaw.tv",
+    "fallbackBaseUrls": [
+      "https://miaw.ltd"
+    ],
+    "frameOrigins": [
+      "https://cdn.staticmoly.me",
+      "https://fradov.com",
+      "https://dotrab.com",
+      "https://miwav.net",
+      "https://vrodaz.com",
+      "https://tapirov.com",
+      "https://ofbax.com",
+      "https://sadrip.com",
+      "https://vromov.com"
+    ],
+    "allowedVideoHosts": [
+      "northlive",
+      "blinkflux",
+      "uqload",
+      "vidzy",
+      "fxpy",
+      "fluxora",
+      "embedwave",
+      "cinesrc",
+      "vidcore",
+      "moviez",
+      "sibnet",
+      "voe",
+      "filemoon",
+      "streamwish",
+      "luluvdo",
+      "sendvid",
+      "mixdrop",
+      "dood",
+      "netu",
+      "mycloud",
+      "megacloud",
+      "vidsrc",
+      "staticmoly",
+      "fradov",
+      "dotrab",
+      "miwav",
+      "vrodaz",
+      "tapirov",
+      "ofbax",
+      "sadrip",
+      "vromov"
+    ]
+  },
+  "liveTv": {
+    "siteBaseUrl": "https://miaw.ltd",
+    "fallbackSiteUrls": [
+      "https://miaw.tv"
+    ],
+    "catalogPath": "/tv",
+    "guidePath": "/api/tv/guide",
+    "framePath": "/api/tv/frame",
+    "sourcePath": "/api/tv/source",
+    "playerBaseUrl": "https://northlive.lol",
+    "fallbackPlayerUrls": [],
+    "playerRouteTemplate": "/api/v1/index.php?route={route}&api_key={apiKey}",
+    "playUrlRoute": "play_url",
+    "streamAuthRoute": "stream_auth",
+    "switchRoute": "switch",
+    "proxyPathHint": "tv_proxy.php",
+    "proxyHeaders": {
+      "sendOriginOnGet": false,
+      "sendSecFetchSameOrigin": true,
+      "sendXNlStreamAuthWithPt": false,
+      "sendCookies": true
+    }
+  },
+  "bridgeManifestUrls": [
+    "https://yahia-tv-miaw-bridge.dili-express-notifications-dispatcher.workers.dev/manifest.json",
+    "https://raw.githubusercontent.com/Anisghd-lab/Yahia-TV-Releases/main/config/bridge-manifest.json",
+    "https://cdn.jsdelivr.net/gh/Anisghd-lab/Yahia-TV-Releases@main/config/bridge-manifest.json"
+  ],
+  "probeHealth": {
+    "miawTvOk": true,
+    "liveSiteOk": true,
+    "channelCount": 954,
+    "northliveOk": true,
+    "sampleChannelTested": "tf1",
+    "sampleSlugTested": "tf-1-c",
+    "sampleM3u8Ok": true,
+    "latencyMs": 3366,
+    "error": null
+  }
+}
