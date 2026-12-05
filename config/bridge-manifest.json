@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T11:56:09Z",
-  "revision": 5,
+  "updatedAt": "2026-12-05T21:32:28Z",
+  "revision": 10,
   "vod": {
     "primaryBaseUrl": "https://miaw.tv",
     "fallbackBaseUrls": [
@@ -9,14 +9,14 @@
     ],
     "frameOrigins": [
       "https://cdn.staticmoly.me",
-      "https://fradov.com",
       "https://dotrab.com",
-      "https://miwav.net",
+      "https://vromov.com",
       "https://vrodaz.com",
-      "https://tapirov.com",
+      "https://fradov.com",
       "https://ofbax.com",
-      "https://sadrip.com",
-      "https://vromov.com"
+      "https://miwav.net",
+      "https://tapirov.com",
+      "https://sadrip.com"
     ],
     "allowedVideoHosts": [
       "northlive",
@@ -42,14 +42,14 @@
       "megacloud",
       "vidsrc",
       "staticmoly",
-      "fradov",
       "dotrab",
-      "miwav",
+      "vromov",
       "vrodaz",
-      "tapirov",
+      "fradov",
       "ofbax",
-      "sadrip",
-      "vromov"
+      "miwav",
+      "tapirov",
+      "sadrip"
     ]
   },
   "liveTv": {
@@ -77,18 +77,18 @@
   },
   "bridgeManifestUrls": [
     "https://yahia-tv-miaw-bridge.dili-express-notifications-dispatcher.workers.dev/manifest.json",
-    "https://raw.githubusercontent.com/Anisghd-lab/Yahia-TV-Releases/main/config/bridge-manifest.json",
-    "https://cdn.jsdelivr.net/gh/Anisghd-lab/Yahia-TV-Releases@main/config/bridge-manifest.json"
+    "https://raw.githubusercontent.com/Anisghd-lab/Yahia-TV/main/config/bridge-manifest.json",
+    "https://cdn.jsdelivr.net/gh/Anisghd-lab/Yahia-TV@main/config/bridge-manifest.json"
   ],
   "probeHealth": {
     "miawTvOk": true,
     "liveSiteOk": true,
-    "channelCount": 954,
+    "channelCount": 931,
     "northliveOk": true,
     "sampleChannelTested": "tf1",
     "sampleSlugTested": "tf-1-c",
     "sampleM3u8Ok": true,
-    "latencyMs": 3366,
+    "latencyMs": 2849,
     "error": null
   }
 }
