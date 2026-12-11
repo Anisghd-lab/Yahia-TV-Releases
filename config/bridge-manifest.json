@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:32:28Z",
-  "revision": 10,
+  "updatedAt": "2026-12-11T20:33:29Z",
+  "revision": 11,
   "vod": {
     "primaryBaseUrl": "https://miaw.tv",
     "fallbackBaseUrls": [
@@ -16,7 +16,8 @@
       "https://ofbax.com",
       "https://miwav.net",
       "https://tapirov.com",
-      "https://sadrip.com"
+      "https://sadrip.com",
+      "https://pefimatupajany.com"
     ],
     "allowedVideoHosts": [
       "northlive",
@@ -49,7 +50,8 @@
       "ofbax",
       "miwav",
       "tapirov",
-      "sadrip"
+      "sadrip",
+      "pefimatupajany"
     ]
   },
   "liveTv": {
@@ -83,12 +85,12 @@
   "probeHealth": {
     "miawTvOk": true,
     "liveSiteOk": true,
-    "channelCount": 931,
+    "channelCount": 908,
     "northliveOk": true,
     "sampleChannelTested": "tf1",
     "sampleSlugTested": "tf-1-c",
     "sampleM3u8Ok": true,
-    "latencyMs": 2849,
+    "latencyMs": 3440,
     "error": null
   }
 }
