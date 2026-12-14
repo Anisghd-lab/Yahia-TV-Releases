@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T16:30:06Z",
-  "revision": 13,
+  "updatedAt": "2026-12-14T06:42:59Z",
+  "revision": 14,
   "vod": {
     "primaryBaseUrl": "https://miaw.tv",
     "fallbackBaseUrls": [
@@ -85,12 +85,12 @@
   "probeHealth": {
     "miawTvOk": true,
     "liveSiteOk": true,
-    "channelCount": 917,
+    "channelCount": 946,
     "northliveOk": true,
-    "sampleChannelTested": "france2",
-    "sampleSlugTested": "france-2-c",
+    "sampleChannelTested": "tf1",
+    "sampleSlugTested": "tf-1-c",
     "sampleM3u8Ok": true,
-    "latencyMs": 2589,
+    "latencyMs": 2812,
     "error": null
   }
 }
