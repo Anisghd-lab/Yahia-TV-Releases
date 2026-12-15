@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:42:59Z",
-  "revision": 14,
+  "updatedAt": "2026-12-15T02:51:57Z",
+  "revision": 15,
   "vod": {
     "primaryBaseUrl": "https://miaw.tv",
     "fallbackBaseUrls": [
@@ -9,8 +9,8 @@
     ],
     "frameOrigins": [
       "https://cdn.staticmoly.me",
-      "https://miwav.net",
       "https://fradov.com",
+      "https://miwav.net",
       "https://vrodaz.com",
       "https://dotrab.com",
       "https://vromov.com",
@@ -43,8 +43,8 @@
       "megacloud",
       "vidsrc",
       "staticmoly",
-      "miwav",
       "fradov",
+      "miwav",
       "vrodaz",
       "dotrab",
       "vromov",
@@ -85,12 +85,12 @@
   "probeHealth": {
     "miawTvOk": true,
     "liveSiteOk": true,
-    "channelCount": 946,
+    "channelCount": 947,
     "northliveOk": true,
     "sampleChannelTested": "tf1",
     "sampleSlugTested": "tf-1-c",
     "sampleM3u8Ok": true,
-    "latencyMs": 2812,
+    "latencyMs": 2986,
     "error": null
   }
 }
